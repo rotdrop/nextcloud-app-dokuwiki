@@ -10,6 +10,9 @@ DEV_LIB_DIR = $(ABSSRCDIR)/dev-scripts/lib
 
 TS_PHP_SOURCE_DIRS = lib
 
+# use the locked PHP development tools of the build-system
+SHARED_VENDOR_BIN = 1
+
 include $(DEV_LIB_DIR)/makefile/app.mk
 
 toolkit-l10n: vendor-scoped/autoload.php

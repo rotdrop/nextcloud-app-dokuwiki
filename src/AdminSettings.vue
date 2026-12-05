@@ -50,12 +50,12 @@
              @change="saveSetting('enableSSLVerify')"
       >
       <label for="enable-ssl-verify"
-             :title="t(appName, 'Disable SSL verification, e.g. for self-signed certificates or known mis-matching host-names like \'localhost\'.')"
+             :title="t(appName, 'Disable SSL verification, e.g. for self-signed certificates or known mismatching host-names like \'localhost\'.')"
       >
         {{ t(appName, 'Enable SSL verification.') }}
       </label>
       <p class="hint">
-        {{ t(appName, 'Disable SSL verification, e.g. for self-signed certificates or known mis-matching host-names like \'localhost\'.') }}
+        {{ t(appName, 'Disable SSL verification, e.g. for self-signed certificates or known mismatching host-names like \'localhost\'.') }}
       </p>
     </NcSettingsSection>
   </div>

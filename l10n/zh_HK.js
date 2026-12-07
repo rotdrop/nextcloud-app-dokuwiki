@@ -40,6 +40,7 @@ OC.L10N.register(
     "Please enter the location of the already installed DokuWiki instance. This should either be a path, absolute or relative to the root of the web server, or a complete URL pointing to the web location of the DokuWiki. In order to make things work, your have to enable the XML-RPC protocol in your DokuWiki." : "請輸入已安裝的 DokuWiki 實例的位置。這應該是到 Web 伺服器器根目錄的絕對或相對路徑，或者是指向 DokuWiki 的 Web 位置的完整 URL。為了使事情正常進行， 您必須在您的 DokuWiki 中啟用 XML-RPC 協定。",
     "DokuWiki Session Refresh Interval [s]" : "DokuWiki 工作階段重新整理間隔 [秒]",
     "Please enter the desired session-refresh interval here. The interval is measured in seconds and should be somewhat smaller than the configured session life-time for the DokuWiki instance in use." : "請在此輸入所需的工作階段重新整理間隔。時間間隔以秒為單位，應該略小於為正在使用的 DokuWiki 站台設定的工作階段生命週期。",
+    "Disable SSL verification, e.g. for self-signed certificates or known mismatching host-names like 'localhost'." : "停用 SSL 驗證，例如對於自簽憑證或已知的不相符主機名稱，如「localhost」。",
     "Enable SSL verification." : "啟用 SSL 驗證。",
     "Unable to load the initial view, this is likely a bug in this app. Please report a bug." : "無法載入初始畫面，這很可能是此應用程式的錯誤。請回報此錯誤。",
     "DokuWiki Wrapper for Nextcloud" : "Nextcloud 的 Dokuwiki Wrapper",

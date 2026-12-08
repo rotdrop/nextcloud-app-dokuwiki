@@ -1,7 +1,7 @@
 OC.L10N.register(
     "dokuwiki",
     {
-    "Archive format of \"%1$s\" detected as \"%2$s\", but there is no backend driver installed which can decompress \".%3$s\" files." : "Arkivformatet för ”%1$s” identifierades som ”%2$s”, men ingen installerad backenddrivrutin kan packa upp .%3$s-filer.",
+    "Archive format of \"%1$s\" detected as \"%2$s\", but there is no backend driver installed which can decompress \".%3$s\" files." : "Arkivformatet för ”%1$s” identifierades som ”%2$s”, men det saknas en installerad serverkomponent som kan packa upp filer av typen .%3$s.",
     "Error response from call to internal route \"%1$s\": %2$s" : "Felsvar från anropet till den interna rutten \"%1$s\": %2$s",
     "Error response from call to internal route \"%1$s\": %2$s --  %3$s" : "Felsvar från anropet till den interna rutten \"%1$s\": %2$s --  %3$s",
     "Installation instructions:" : "Installationsanvisningar:",
@@ -12,7 +12,7 @@ OC.L10N.register(
     "Supported data formats are \"%1$s\" and \"%2$s\", specified was \"%3$s\"." : "Dataformat som stöds är \"%1$s\" och \"%2$s\", men \"%3$s\" angavs.",
     "The \"%1$s\" driver claims to handle this format, but cannot extract the archive content." : "Drivrutinen ”%1$s” uppger att den kan hantera formatet men kan inte extrahera arkivets innehåll.",
     "The \"%1$s\" driver could handle this format, but it is not installed." : "Drivrutinen ”%1$s” kan hantera formatet men är inte installerad.",
-    "The archive format of \"%1$s\" has been detected as \"%2$s\", but there is no backend driver installed which can deal with this format." : "Arkivformatet för ”%1$s” identifierades som ”%2$s”, men ingen installerad backenddrivrutin kan hantera formatet.",
+    "The archive format of \"%1$s\" has been detected as \"%2$s\", but there is no backend driver installed which can deal with this format." : "Arkivformatet för ”%1$s” identifierades som ”%2$s”, men det saknas en installerad serverkomponent som kan hantera formatet.",
     "The input color values are invalid." : "De angivna färgvärdena är ogiltiga.",
     "The supplied color-string \"%s\" seems to be invalid." : "Den angivna färgsträngen ”%s” verkar vara ogiltig.",
     "There is no archive file associated with this archiver instance." : "Ingen arkivfil är kopplad till den här arkiveringsinstansen.",
@@ -40,6 +40,7 @@ OC.L10N.register(
     "Please enter the location of the already installed DokuWiki instance. This should either be a path, absolute or relative to the root of the web server, or a complete URL pointing to the web location of the DokuWiki. In order to make things work, your have to enable the XML-RPC protocol in your DokuWiki." : "Ange platsen för den redan installerade DokuWiki-instansen. Det ska vara antingen en absolut eller relativ sökväg från webbserverns rot, eller en fullständig URL till DokuWikis webbplats. För att integrationen ska fungera måste du aktivera XML-RPC-protokollet i DokuWiki.",
     "DokuWiki Session Refresh Interval [s]" : "Uppdateringsintervall för DokuWiki-session [s]",
     "Please enter the desired session-refresh interval here. The interval is measured in seconds and should be somewhat smaller than the configured session life-time for the DokuWiki instance in use." : "Ange önskat uppdateringsintervall för sessionen. Intervallet mäts i sekunder och bör vara något kortare än den konfigurerade sessionslivslängden för DokuWiki-instansen.",
+    "Disable SSL verification, e.g. for self-signed certificates or known mismatching host-names like 'localhost'." : "Inaktivera SSL-verifiering, till exempel för självsignerade certifikat eller värdnamn som inte matchar, exempelvis ”localhost”.",
     "Enable SSL verification." : "Aktivera SSL-verifiering.",
     "Unable to load the initial view, this is likely a bug in this app. Please report a bug." : "Det gick inte att läsa in startvyn. Det beror troligen på ett fel i appen. Rapportera gärna felet.",
     "DokuWiki Wrapper for Nextcloud" : "DokuWiki-omslag för Nextcloud",

@@ -32,7 +32,7 @@
     "false" : "falsch",
     "DokuWiki Integration" : "DokuWiki Einbindung",
     "DokuWiki" : "DokuWiki",
-    "Embed an existing DokuWiki instance into Nextcloud, potentially with SSO." : "Binde eine existierende DokuWiki Instanz in Nextcloud ein, potentiell mit SSO.",
+    "Embed an existing DokuWiki instance into Nextcloud, potentially with SSO." : "Binde eine existierende DokuWiki-Instanz in Nextcloud ein, potentiell mit SSO.",
     "Embed an existing DokuWiki instance into Nextcloud, potentially with SSO. For SSO DokuWiki users and Nextcloud users have to coincide, e.g. by using a common authentication backend like LDAP, or with an appropriate auth plugin on either side of the integration." : "Binde eine existierende DokuWiki-Instanz in Nextcloud ein, gegebenenfalls mit SSO. Für SSO müssen DokuWiki-Benutzer und Nextcloud-Benutzer übereinstimmen, z. B. durch ein gemeinsames Authentifizierungs-Backend wie LDAP oder mit einem geeigneten Authentifizierungs-Plugin auf einer der beiden Seiten der Integration.",
     "DokuWiki Installation Path" : "DokuWiki Installationspfad",
     "Please enter the location of the already installed DokuWiki instance. This should either be a path, absolute or relative to the root of the web server, or a complete URL pointing to the web location of the DokuWiki. In order to make things work, your have to enable the XML-RPC protocol in your DokuWiki." : "Webseitenpfad der bereits installierten DokuWiki-Instanz eingeben. Dies sollte entweder der absolute Pfad oder relativ zum Root des Webbrowsers sein, oder einer komplette URL, die auf den Webseitenpfad zeigt. Damit das funktioniert, muss das XML-RPC-Protokoll in DokuWiki aktiviert werden.",

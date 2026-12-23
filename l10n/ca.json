@@ -1,8 +1,13 @@
 { "translations": {
     "Archive format of \"%1$s\" detected as \"%2$s\", but there is no backend driver installed which can decompress \".%3$s\" files." : "El format d'arxiu de \"%1$s\" s'ha detectat com a \"%2$s\", però no hi ha instal·lat cap controlador de rerefons que pugui descomprimir fitxers \".%3$s\".",
+    "Error response from call to internal route \"%1$s\": %2$s" : "Resposta d'error de la crida a la ruta interna «%1$s»: %2$s",
+    "Error response from call to internal route \"%1$s\": %2$s --  %3$s" : "Resposta d'error de la crida a la ruta interna «%1$s»: %2$s --  %3$s",
     "Installation instructions:" : "Instruccions d'instal·lació:",
     "Installation problem; the required resource \"%1$s\" of type \"%2$s\" is not installed on the server, please contact the system administrator!" : "Problema d'instal·lació; el recurs necessari \"%1$s\" del tipus \"%2$s\" no està instal·lat al servidor, poseu-vos en contacte amb l'administrador del sistema!",
+    "Invalid OCS response from call to internal route \"%1$s\": %2$s" : "Resposta d'OCS no vàlida de la crida a la ruta interna «%1$s»: %2$s",
+    "Invalid response from API call: \"%s\"" : "Resposta no vàlida de la crida a l'API: «%s»",
     "Please install the \"%s\" program on the server." : "Instal·leu el programa \"%s\" al servidor.",
+    "Supported data formats are \"%1$s\" and \"%2$s\", specified was \"%3$s\"." : "Els formats de dades compatibles són «%1$s» i «%2$s»; s'ha especificat «%3$s».",
     "The \"%1$s\" driver claims to handle this format, but cannot extract the archive content." : "El controlador \"%1$s\" afirma que admet aquest format, però no pot extreure el contingut de l'arxiu.",
     "The \"%1$s\" driver could handle this format, but it is not installed." : "El controlador \"%1$s\" podria admetre aquest format, però no està instal·lat.",
     "The archive format of \"%1$s\" has been detected as \"%2$s\", but there is no backend driver installed which can deal with this format." : "El format d'arxiu de \"%1$s\" s'ha detectat com a \"%2$s\", però no hi ha instal·lat cap controlador de rerefons que pugui tractar aquest format.",
@@ -33,7 +38,12 @@
     "Please enter the location of the already installed DokuWiki instance. This should either be a path, absolute or relative to the root of the web server, or a complete URL pointing to the web location of the DokuWiki. In order to make things work, your have to enable the XML-RPC protocol in your DokuWiki." : "Introduïu la ubicació de la instància de DokuWiki ja instal·lada. Hauria de ser un camí, absolut o relatiu a l'arrel del servidor web, o un URL complet que apunta a la ubicació web del DokuWiki. Per tal que les coses funcionin, heu d'habilitar el protocol XML-RPC al vostre DokuWiki.",
     "DokuWiki Session Refresh Interval [s]" : "Interval d'actualització de la sessió DokuWiki [s]",
     "Please enter the desired session-refresh interval here. The interval is measured in seconds and should be somewhat smaller than the configured session life-time for the DokuWiki instance in use." : "Introduïu aquí l'interval d'actualització de sessió desitjat. L'interval es mesura en segons i hauria de ser una mica més petit que el temps de vida de la sessió configurat per a la instància de DokuWiki en ús.",
+    "Disable SSL verification, e.g. for self-signed certificates or known mismatching host-names like 'localhost'." : "Desactiva la verificació SSL, p. ex. per a certificats autosignats o noms d'amfitrió que se sap que no coincideixen, com ara «localhost».",
     "Enable SSL verification." : "Habilita la verificació SSL.",
+    "Unable to load the initial view, this is likely a bug in this app. Please report a bug." : "No es pot carregar la vista inicial; probablement es tracta d'un error d'aquesta aplicació. Informeu de l'error.",
+    "DokuWiki Wrapper for Nextcloud" : "Contenidor de DokuWiki per al Nextcloud",
+    "Unable to access the contents of the wrapped {wrappedApp} instance.\nThis may be caused by cross-domain access restrictions.\nPlease check that your Nextcloud instance ({nextcloudUrl}) and the wrapped {wrappedApp} instance ({iFrameUrl}) are served from the same domain." : "No es pot accedir al contingut de la instància integrada de {wrappedApp}.\nAixò pot ser degut a les restriccions d'accés entre dominis.\nComproveu que la vostra instància del Nextcloud ({nextcloudUrl}) i la instància integrada de {wrappedApp} ({iFrameUrl}) se serveixen des del mateix domini.",
+    "Link to wiki page \"{href}\"" : "Enllaç a la pàgina wiki «{href}»",
     "Links to wiki pages are disabled in preview mode." : "Els enllaços a pàgines wiki estan desactivats en mode de vista prèvia.",
     "Links to media files are disabled in preview mode." : "Els enllaços als fitxers multimèdia estan desactivats en mode de vista prèvia."
 },"pluralForm" :"nplurals=2; plural=(n != 1);"

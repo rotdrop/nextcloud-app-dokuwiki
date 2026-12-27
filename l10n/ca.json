@@ -24,7 +24,7 @@
     "Unknown admin setting: \"%1$s\"" : "Paràmetre d'administrador desconegut: \"%1$s\"",
     "The admin setting \"%1$s\" is read-only" : "El paràmetre de l'administrador \"%1$s\" és només de lectura",
     "Scheme of external URL must be one of \"http\" or \"https\", but nothing was specified." : "L'esquema d'URL extern ha de ser \"http\" o \"https\", però no s'ha especificat res.",
-    "Scheme of external URL must be one of \"http\" or \"https\", \"%s\" given." : "L'esquema d'URL extern ha de ser un dels \"http\" o \"https\", \"%s\" indicats.",
+    "Scheme of external URL must be one of \"http\" or \"https\", \"%s\" given." : "L'esquema d'URL extern ha de ser \"http\" o \"https\", però s'ha indicat \"%s\".",
     "Host-part of external URL seems to be empty" : "La part de l'amfitrió de l'URL extern sembla estar buida",
     "Value \"%1$s\" for setting \"%2$s\" is either not convertible to integer or out of range (minimum is %d seconds)." : "El valor \"%1$s\" per al paràmetre \"%2$s\" no es pot convertir en enter o està fora de l'interval (el mínim és de %d segons).",
     "Value \"%1$s\" for setting \"%2$s\" is not convertible to boolean." : "El valor \"%1$s\" per paràmetre \"%2$s\" no es pot convertir en booleà.",
